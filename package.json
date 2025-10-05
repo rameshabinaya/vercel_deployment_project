@@ -1,0 +1,43 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "A modern, visually appealing Snake game built with HTML5 Canvas, featuring smooth animations, particle effects, mobile controls, and sound effects.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "snake-game",
+    "html5-canvas",
+    "javascript",
+    "game",
+    "web-game",
+    "mobile-friendly",
+    "responsive",
+    "particle-effects",
+    "sound-effects"
+  ],
+  "author": "Snake Game Project",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/snake-game.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/snake-game/issues"
+  },
+  "homepage": "https://github.com/yourusername/snake-game#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

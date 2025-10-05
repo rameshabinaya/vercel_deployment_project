@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🐍 Snake Game</h1>
+            <div class="score-display">
+                <span>Score: <span id="score">0</span></span>
+                <span>High Score: <span id="highScore">0</span></span>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        
+        <div id="gameOverlay" class="game-overlay">
+            <div class="overlay-content">
+                <h2 id="overlayTitle">Press SPACE to Start</h2>
+                <p id="overlayMessage">Use arrow keys to move</p>
+            </div>
+        </div>
+        
+        <div class="key-controls">
+            <div class="key-row">
+                <div class="key">↑</div>
+            </div>
+            <div class="key-row">
+                <div class="key">←</div>
+                <div class="key">↓</div>
+                <div class="key">→</div>
+            </div>
+        </div>
+        
+        <div class="game-buttons">
+            <button id="pauseBtn" class="game-btn">⏸️ Pause</button>
+            <button id="resetBtn" class="game-btn">🔄 Reset</button>
+            <button id="soundToggle" class="game-btn">🔊 Sound</button>
+        </div>
+        
+        <div class="mobile-controls">
+            <div class="mobile-control-row">
+                <button class="mobile-control-btn" data-direction="up">↑</button>
+            </div>
+            <div class="mobile-control-row">
+                <button class="mobile-control-btn" data-direction="left">←</button>
+                <button class="mobile-control-btn" data-direction="down">↓</button>
+                <button class="mobile-control-btn" data-direction="right">→</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="src/js/script.js"></script>
+</body>
+</html>
